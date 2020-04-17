@@ -1,3 +1,6 @@
+og hérna er þetta í tinkercad
+[thinkercad](https://www.tinkercad.com/things/2P4XdFBgdQy)
+
 /*
   LiquidCrystal Library - Hello World
 
