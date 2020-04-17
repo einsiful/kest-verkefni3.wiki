@@ -37,22 +37,18 @@
  http://www.arduino.cc/en/Tutorial/LiquidCrystal
 Library originally added 18 Apr 2008 by David A. Mellis library modified 5 Jul 2009 by Limor Fried (http://www.ladyada.net) example added 9 Jul 2009 by Tom Igoe modified 22 Nov 2010 by Tom Igoe modified 7 Nov 2016 by Arturo Guadalupi This example code is in the public domain. http://www.arduino.cc/en/Tutorial/LiquidCrystalHelloWorld
 `*/
-
 // include the library code:
 #include
-
 // initialize the library by associating any needed LCD interface pin
 // with the arduino pin number it is connected to
 const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
 LiquidCrystal lcd(7, 8, 9, 10, 11, 12);
-
 void setup() {
 // set up the LCD’s number of columns and rows:
 lcd.begin(16, 2);
 // Print a message to the LCD.
 lcd.print("Einsiful");
 }
-
 void loop() {
 // set the cursor to column 0, line 1
 // (note: line 1 is the second row, since counting begins with 0):
